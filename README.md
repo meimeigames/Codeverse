@@ -46,8 +46,8 @@ CodeVerse — прогрессивное веб-приложение (PWA): ад
 
 ## Где открыть
 
-- **Веб и телефон:** https://abyzer-1337.github.io/Codeverse/ — публикуется автоматически (GitHub Actions → GitHub Pages). На телефоне открой ссылку и добавь на главный экран: iPhone — «Поделиться» → «На экран „Домой“», Android — меню ⋮ → «Установить приложение».
-- **Компьютер (.exe, .dmg, .AppImage):** раздел [Releases](https://github.com/AbyzeR-1337/Codeverse/releases/tag/desktop-latest) — файлы собираются автоматически при каждом обновлении.
+- **Веб и телефон:** https://meimeigames.github.io/Codeverse/ — публикуется автоматически (GitHub Actions → GitHub Pages). На телефоне открой ссылку и добавь на главный экран: iPhone — «Поделиться» → «На экран „Домой“», Android — меню ⋮ → «Установить приложение».
+- **Компьютер (.exe, .dmg, .AppImage):** раздел [Releases](https://github.com/meimeigames/Codeverse/releases/tag/desktop-latest) — файлы собираются автоматически при каждом обновлении.
   - `CodeVerse-Setup-*.exe` — установщик для Windows (ярлык на рабочем столе, выбор папки);
   - `CodeVerse-Portable-*.exe` — запуск без установки.
   - Сборка не подписана сертификатом, поэтому Windows SmartScreen может предупредить: «Подробнее» → «Выполнить в любом случае».
